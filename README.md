@@ -1,2 +1,9 @@
-# my-first-project_260401063
-My first Github repository
+# My First Project
+
+## About
+This is my first GitHub repository created in ICT Lab.
+
+## Student Info
+- Name: Mahnoor Shahbaz Hashmi
+- Program: BS Electrical Engineering
+- Date: December, 2026
